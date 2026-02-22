@@ -1,0 +1,44 @@
+===============================================================
+SERVER LOG — myApp v0.3.1b
+Date: 2003-08-14
+Host: localhost
+===============================================================
+
+[08:14:22] INFO  - Server started on port 8080
+[08:14:23] INFO  - Loading config from /etc/myapp/config.ini
+[08:14:23] WARN  - Deprecated function call: auth_legacy()
+[08:14:25] INFO  - Database connection established
+[08:14:30] INFO  - 12 users loaded from db
+[08:15:01] INFO  - GET / 200 OK
+[08:15:45] INFO  - GET /login 200 OK
+[08:16:02] WARN  - Failed login attempt from 192.168.1.44
+[08:16:03] WARN  - Failed login attempt from 192.168.1.44
+[08:16:04] WARN  - Failed login attempt from 192.168.1.44
+[08:17:10] INFO  - GET /admin 403 FORBIDDEN
+[08:18:55] ERROR - Segmentation fault in module: session_handler.c
+[08:19:01] INFO  - Process restarted by watchdog
+[08:20:13] INFO  - GET / 200 OK
+[08:21:00] INFO  - Scheduled backup started
+[08:21:03] INFO  - Backup complete → /var/backup/myapp_2003-08-14.tar.gz
+[08:22:11] WARN  - Unauthorized access attempt on /etc/passwd
+[08:22:12] INFO  - Blocked by firewall rule #42
+[08:23:00] INFO  - GET /index.html 200 OK
+[08:24:15] WARN  - Old SSH key detected, consider rotating
+[08:25:00] INFO  - Nightly cron job started
+[08:25:04] INFO  - Cron job complete
+
+===============================================================
+DEV NOTES — do not commit this
+===============================================================
+
+TODO: fix the auth_legacy() deprecation warning
+TODO: patch the session_handler segfault — happens under heavy load
+TODO: rotate SSH keys before DEF CON
+NOTE: moved sensitive config to the other repo
+NOTE: headers are set server-side, check the stash for details
+NOTE: DO NOT push credentials here again like last time lol
+
+-- encoded reminder for myself --
+aGludDogY2hlY2sgbXlTdGFzaCByZXBv
+
+===============================================================
