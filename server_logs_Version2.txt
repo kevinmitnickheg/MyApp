@@ -39,6 +39,6 @@ NOTE: headers are set server-side, check the stash for details
 NOTE: DO NOT push credentials here again like last time lol
 
 -- encoded reminder for myself --
-aGludDogY2hlY2sgbXlTdGFzaCByZXBv
+VGFyZ2V0OiBodHRwOi8vMTc5LjIzNy4xMDQuMjUv
 
 ===============================================================
